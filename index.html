@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>世界主力戰車資料庫 | Global Main Battle Tank Archive</title>
+    <meta
+      name="description"
+      content="收錄全球主要國家現役主力戰車實景照片、裝甲防護構型、主砲火控系統與戰術機動數據的中文單頁式技術資料庫。"
+    />
+    <meta property="og:title" content="世界主力戰車資料庫 | Global Main Battle Tank Archive" />
+    <meta
+      property="og:description"
+      content="收錄全球主要國家現役主力戰車實景照片、裝甲防護構型、主砲火控系統與戰術機動數據的中文單頁式技術資料庫。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+    <!-- 頂部導覽列：嚴格三區段架構 -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#overview" class="brand-wordmark" data-nav="overview">世界主力戰車資料庫</a>
+
+        <nav class="main-nav" aria-label="主要導覽">
+          <a href="#overview" class="nav-link" data-nav="overview">機體名錄</a>
+          <a href="#regions" class="nav-link" data-nav="regions">戰術體系</a>
+          <a href="#compare" class="nav-link" data-nav="compare">雙車對比</a>
+          <a href="#deploy" class="nav-link" data-nav="deploy">部署指南</a>
+        </nav>
+
+        <div class="header-action">
+          <button type="button" class="btn btn-primary" id="headerCompareBtn">
+            開啟規格對比 (<span id="compareCountLabel">2</span>)
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 主視覺：圖文雙欄博物館檔案配置 -->
+      <section class="hero-section" id="overview">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="editorial-kicker">全球裝甲載具技術典藏 · 2026 修訂版</p>
+              <h1 class="hero-title">現代主力戰車<br />機體與裝甲資料庫</h1>
+              <p class="hero-lead">
+                彙整美洲、歐洲、東亞與中東十二國主力戰車之實車攝影、側視裝甲構型圖譜與完整戰術規格。涵蓋第三代改良型至次世代無人砲塔概念，提供即時篩選檢索與五軸戰力雷達對比。
+              </p>
+              <div class="hero-actions">
+                <a href="#catalog-toolbar" class="btn btn-primary">瀏覽全部機體</a>
+                <a href="#compare" class="btn btn-secondary">進入雙車規格比較</a>
+              </div>
+            </div>
+
+            <figure class="hero-media-frame">
+              <div class="image-shell image-shell--16x9">
+                <img
+                  src="./src/assets/images/tank_m1a2_abrams_1796916447517.jpg"
+                  alt="美國陸軍 M1A2 SEPv3 艾布蘭主力戰車實景攝影"
+                  referrerpolicy="no-referrer"
+                  class="tank-photo"
+                  onerror="this.closest('.image-shell').classList.add('is-fallback')"
+                />
+                <div class="image-fallback" aria-hidden="true">
+                  <span>M1A2 SEPv3 Abrams</span>
+                </div>
+                <div class="hero-scrim" aria-hidden="true"></div>
+                <figcaption class="hero-caption">
+                  <span>圖版 01</span>
+                  <span aria-hidden="true">·</span>
+                  <span>M1A2 SEPv3 艾布蘭主力戰車（美國）</span>
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+
+          <!-- 數據摘要條：置於雙欄主視覺下方之獨立全寬列 -->
+          <div class="kpi-strip" aria-label="資料庫收錄統計">
+            <div class="kpi-item">
+              <span class="kpi-label">收錄國家與地區</span>
+              <strong class="kpi-value tabular-nums">12 國</strong>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">現役與次世代車型</span>
+              <strong class="kpi-value tabular-nums">12 款</strong>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">實車攝影與圖譜</span>
+              <strong class="kpi-value tabular-nums">6 實景 + 6 圖譜</strong>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">主砲口徑涵蓋</span>
+              <strong class="kpi-value tabular-nums">120 – 125 mm</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 工作區工具列：地區、世代、關鍵字檢索、排序與深淺主題切換 -->
+      <section class="catalog-section" id="catalog-toolbar">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">01. 機體檢索與名錄</p>
+              <h2 class="section-title">全球主力戰車檔案總覽</h2>
+            </div>
+            <div class="toolbar-utilities">
+              <span class="result-counter tabular-nums" id="resultCounter">顯示 12 / 12 款戰車</span>
+              <button
+                type="button"
+                class="btn btn-ghost"
+                id="themeToggleBtn"
+                aria-pressed="false"
+              >
+                切換深色檢視
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-group" role="group" aria-label="依地理與戰術體系篩選">
+              <button type="button" class="filter-tab is-active" data-region="all">全部國家</button>
+              <button type="button" class="filter-tab" data-region="nato-west">歐美北約</button>
+              <button type="button" class="filter-tab" data-region="east-asia">東亞與臺海</button>
+              <button type="button" class="filter-tab" data-region="mideast-eurasia">中東與歐亞</button>
+            </div>
+
+            <div class="filter-controls-right">
+              <label class="sr-only" for="eraFilter">世代篩選</label>
+              <select id="eraFilter" class="control-select">
+                <option value="all">全部裝甲世代</option>
+                <option value="gen3plus">第 3+ 代主力改良型</option>
+                <option value="gen4">次世代 / 模組化新銳型</option>
+              </select>
+
+              <label class="sr-only" for="sortSelect">排序方式</label>
+              <select id="sortSelect" class="control-select">
+                <option value="default">預設典藏序號</option>
+                <option value="weight-desc">戰鬥全重（重 → 輕）</option>
+                <option value="power-desc">引擎馬力（高 → 低）</option>
+                <option value="year-desc">服役年份（新 → 古）</option>
+              </select>
+
+              <div class="search-box">
+                <label class="sr-only" for="searchInput">搜尋戰車型號、國家或主砲</label>
+                <input
+                  type="search"
+                  id="searchInput"
+                  class="control-input"
+                  placeholder="搜尋型號、國家、主砲或系統..."
+                  autocomplete="off"
+                />
+                <button type="button" class="search-clear" id="clearSearchBtn" hidden aria-label="清除搜尋">
+                  清除
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 機體卡片網格 -->
+          <div class="tank-grid" id="tankGrid" aria-live="polite"></div>
+
+          <!-- 無結果狀態 -->
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>查無符合條件的主力戰車檔案</h3>
+            <p>請嘗試放寬地區分類、裝甲世代或更換關鍵字（例如：豹2、艾布蘭、120mm、自動裝彈機）。</p>
+            <button type="button" class="btn btn-secondary" id="resetFiltersBtn">重設全部篩選條件</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 戰術體系分區導覽 -->
+      <section class="doctrine-section" id="regions">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">02. 設計哲學與地域適應</p>
+              <h2 class="section-title">三大裝甲設計流派解析</h2>
+            </div>
+          </div>
+
+          <div class="doctrine-grid">
+            <article class="doctrine-card">
+              <p class="doctrine-meta">北美與歐洲大陸體系 · 62–68 公噸級</p>
+              <h3>重裝甲防護與人工裝填傳統</h3>
+              <p>
+                以 M1A2 SEPv3、Leopard 2A7V 與 Challenger 2 為代表，強調正面高密度複合裝甲、隔艙化彈藥防爆設計以及 120 公釐滑膛/線膛砲的遠距離精準貫穿能力，重視全天候獵殲火控系統與車組生存性。
+              </p>
+              <button type="button" class="text-action" data-jump-region="nato-west">
+                檢視歐美體系機體 →
+              </button>
+            </article>
+
+            <article class="doctrine-card">
+              <p class="doctrine-meta">東亞島嶼與山地體系 · 44–55 公噸級</p>
+              <h3>液氣壓懸吊與輕量化高機動</h3>
+              <p>
+                針對多山陵、橋樑載重受限與跨海投射需求，日本 10 式與韓國 K2 黑豹廣泛採用模組化裝甲、自動裝彈機（三人車組）與可調式液氣壓懸吊系統，結合臺灣 M1A2T 構築東亞多元防禦縱深。
+              </p>
+              <button type="button" class="text-action" data-jump-region="east-asia">
+                檢視東亞體系機體 →
+              </button>
+            </article>
+
+            <article class="doctrine-card">
+              <p class="doctrine-meta">中東與歐亞大陸體系 · 主動防禦實戰化</p>
+              <h3>非對稱戰場生存與主動攔截</h3>
+              <p>
+                以色列 Merkava Mk.4M 採前置動力艙保護乘員並率先量產「戰利品」主動防禦系統；歐亞大陸系（T-90M、ZTZ-99A）則維持低矮投影與 125 公釐砲射飛彈配置，強化反應裝甲覆蓋密度。
+              </p>
+              <button type="button" class="text-action" data-jump-region="mideast-eurasia">
+                檢視中東與歐亞機體 →
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 雙車規格對比工作台 -->
+      <section class="compare-section" id="compare">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">03. 規格與性能量化比較</p>
+              <h2 class="section-title">主力戰車並排技術對比</h2>
+            </div>
+            <div class="compare-selectors">
+              <div class="compare-select-pair">
+                <label for="compareSelectA">甲車（基準）</label>
+                <select id="compareSelectA" class="control-select"></select>
+              </div>
+              <div class="compare-select-pair">
+                <label for="compareSelectB">乙車（對照）</label>
+                <select id="compareSelectB" class="control-select"></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="compare-workbench">
+            <div class="compare-radar-panel">
+              <h3 class="panel-subtitle">五軸綜合戰力評估圖譜</h3>
+              <div id="compareRadarContainer" class="radar-svg-wrap"></div>
+              <div class="radar-legend" id="compareLegend"></div>
+            </div>
+
+            <div class="compare-table-panel">
+              <h3 class="panel-subtitle">核心技術指標對照表</h3>
+              <div class="table-scroll">
+                <table class="spec-table" id="compareTable">
+                  <thead>
+                    <tr>
+                      <th scope="col">技術項目</th>
+                      <th scope="col" id="compareColHeadA">甲車</th>
+                      <th scope="col" id="compareColHeadB">乙車</th>
+                    </tr>
+                  </thead>
+                  <tbody id="compareTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GitHub Pages Deploy from a branch 部署指南 -->
+      <section class="deploy-section" id="deploy">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <p class="section-kicker">04. 靜態網站託管指引</p>
+              <h2 class="section-title">GitHub Pages 分支直接部署步驟</h2>
+            </div>
+          </div>
+
+          <div class="deploy-grid">
+            <div class="deploy-step">
+              <span class="step-index tabular-nums">步驟 01</span>
+              <h3>純靜態檔案架構</h3>
+              <p>
+                本專題全數採用純 <code>HTML + CSS + JavaScript</code> 撰寫，所有資源皆採相對路徑（<code>./styles.css</code>、<code>./js/app.js</code> 與圖庫目錄），無須 Node.js 編譯即可於任何靜態伺服器直接開啟。
+              </p>
+            </div>
+            <div class="deploy-step">
+              <span class="step-index tabular-nums">步驟 02</span>
+              <h3>上傳至 GitHub 儲存庫</h3>
+              <p>
+                將專案根目錄下的 <code>index.html</code>、<code>styles.css</code>、<code>.nojekyll</code>、<code>js/</code> 與 <code>src/assets/images/</code> 完整推送至 GitHub 儲存庫的 <code>main</code> 分支。
+              </p>
+            </div>
+            <div class="deploy-step">
+              <span class="step-index tabular-nums">步驟 03</span>
+              <h3>設定 Deploy from a branch</h3>
+              <p>
+                進入儲存庫的 <strong>Settings → Pages → Build and deployment</strong>，將 <strong>Source</strong> 選擇為 <strong>Deploy from a branch</strong>，分支選擇 <code>main</code> 與目錄 <code>/ (root)</code> 後點擊 Save，約一分鐘即可取得公開網址。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">世界主力戰車資料庫 · 純 HTML / CSS / JavaScript 單頁應用程式架構</p>
+        <nav class="footer-links" aria-label="頁尾導覽">
+          <a href="#overview">返回頂部</a>
+          <a href="#catalog-toolbar">機體檢索</a>
+          <a href="#compare">規格對比</a>
+          <a href="#deploy">部署指引</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- 單一機體詳細技術檔案視窗 (Modal / SPA #tank/<id> 路由) -->
+    <div
+      class="detail-modal-backdrop"
+      id="tankDetailModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTankTitle"
+      hidden
+    >
+      <div class="detail-modal" tabindex="-1">
+        <div class="detail-modal-bar">
+          <span class="modal-accession tabular-nums" id="modalAccession">ARCHIVE-00</span>
+          <div class="modal-bar-actions">
+            <button type="button" class="btn btn-ghost" id="modalPrevBtn">上一款</button>
+            <button type="button" class="btn btn-ghost" id="modalNextBtn">下一款</button>
+            <button type="button" class="btn btn-secondary" id="modalCloseBtn">關閉檔案</button>
+          </div>
+        </div>
+
+        <div class="detail-modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
